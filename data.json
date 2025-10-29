@@ -1,0 +1,16 @@
+{
+  "users": {
+    "Nhat1901": {
+      "password": "19012015",
+      "points": 0,
+      "gems": 0,
+      "pending": [],
+      "history": [],
+      "role": "admin"
+    }
+  },
+  "requests": [],
+  "nextRequestId": 1,
+  "sessions": {},
+  "logs": []
+}
